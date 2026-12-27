@@ -26,7 +26,7 @@
 
 I'm **Fahad Ur Rehman**, a **Senior Software Engineer specializing in React Native and Full-Stack Development**.
 
-With **5+ years of software development experience**, I build scalable mobile and web applications, develop backend services, and turn product ideas into production-ready solutions.
+With **years of software development experience**, I build scalable mobile and web applications, develop backend services, and turn product ideas into production-ready solutions.
 
 My primary expertise is **React Native and Expo**, complemented by hands-on experience with React.js, Next.js, Node.js, Express.js and modern database technologies.
 
